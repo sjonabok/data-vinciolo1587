@@ -11,3 +11,11 @@ We read the [Internet Archive scan](https://archive.org/details/vinciolo1587less
 [Edition candidates](books/edition_candidates.csv) lists the folios for this copy cited in *Vinciolo—36 Years*. Folio and cell-level matching remain to be reviewed. The [1588 dataset](https://github.com/HiDefTextiles/sjonabok-data-vinciolo1588) covers a different edition of the work.
 
 Public-domain designs. Source scans are linked. Scan terms: https://creativecommons.org/licenses/by-nc-sa/4.0/ [Holding institution record](https://gallica.bnf.fr/ark:/12148/btv1b86220548).
+
+## Complete panels and separately charted motifs
+
+The gallery pairs the complete designs on n120 and n124 with S21 and S22
+from *Vinciolo—36 Years*. Their frame and centre references are listed in
+[component_references.csv](books/component_references.csv). The overlays
+compare the shared area of the complete grids. The component chart IDs
+record the reconstruction's editorial segmentation.
