@@ -2791,7 +2791,23 @@
         "status": "no automatic grid",
         "candidates": []
       },
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1587_122_p2",
+          "panel": "S16 motif",
+          "derived_from": "vinciolo1587_122_p1.txt",
+          "source_grid_revision": "48b242b05cda4507fc5a86fbbcfcf013f9156737",
+          "source_cell_box": [
+            4,
+            4,
+            49,
+            49
+          ],
+          "rows": 45,
+          "cols": 45
+        }
+      ]
     },
     {
       "page": "n123",
@@ -2939,7 +2955,23 @@
         "status": "no automatic grid",
         "candidates": []
       },
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1587_126_p2",
+          "panel": "S19 motif",
+          "derived_from": "vinciolo1587_126_p1.txt",
+          "source_grid_revision": "48b242b05cda4507fc5a86fbbcfcf013f9156737",
+          "source_cell_box": [
+            4,
+            4,
+            49,
+            49
+          ],
+          "rows": 45,
+          "cols": 45
+        }
+      ]
     },
     {
       "page": "n127",
@@ -3326,7 +3358,23 @@
         "status": "no automatic grid",
         "candidates": []
       },
-      "selection": "design page"
+      "selection": "design page",
+      "panel_readings": [
+        {
+          "grid_id": "vinciolo1587_136_p2",
+          "panel": "M11 motif",
+          "derived_from": "vinciolo1587_136_p1.txt",
+          "source_grid_revision": "48b242b05cda4507fc5a86fbbcfcf013f9156737",
+          "source_cell_box": [
+            4,
+            6,
+            49,
+            49
+          ],
+          "rows": 43,
+          "cols": 45
+        }
+      ]
     },
     {
       "page": "n137",

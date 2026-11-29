@@ -15,7 +15,7 @@
     "record_url": "https://gallica.bnf.fr/ark:/12148/btv1b86220548",
     "rights": "Public-domain designs. Source scans are linked. Scan terms: https://creativecommons.org/licenses/by-nc-sa/4.0/",
     "kind": "printed pattern book (woodcut)",
-    "status": "First pass · 24 draft grids",
+    "status": "First pass · 27 draft grids",
     "work_group": "vinciolo-singuliers",
     "notes": "This is the 1587 BnF edition cited in the CEPR concordance. The 1588 Met dataset represents a later edition. Archive leaf numbers identify scan images."
   },
@@ -34,7 +34,7 @@
       "url": "https://archive.org/details/Vinciolo36Years3",
       "year": 2016,
       "role": "secondary chart reference",
-      "scope": "CEPR re-chartings and historical folio concordance. The candidate ledger lists the references for the 1587 BNF copy. S21 and S22 are paired to complete 1587 panels. The edition separately charts their frames and centres."
+      "scope": "CEPR re-chartings and historical folio concordance. The gallery shows 10 visually matched reference charts for this copy."
     }
   ],
   "provenance": [],

@@ -1,6 +1,6 @@
 # Les Singuliers et Nouveaux Pourtraicts (1587)
 
-The [draft TXT gallery](https://hideftextiles.github.io/sjonabok-data-vinciolo1587/) contains 24 draft grids from 24 pages. The first-pass report covers all 157 scan pages. Candidate grid fit and motif boundaries still need review.
+The [draft TXT gallery](https://hideftextiles.github.io/sjonabok-data-vinciolo1587/) contains 27 draft grids from 24 pages. The first-pass report covers all 157 scan pages. Candidate grid fit and motif boundaries still need review.
 
 This is the 1587 BnF edition cited in the CEPR concordance. The 1588 Met dataset represents a later edition. Archive leaf numbers identify scan images.
 
@@ -19,3 +19,8 @@ from *Vinciolo—36 Years*. Their frame and centre references are listed in
 [component_references.csv](books/component_references.csv). The overlays
 compare the shared area of the complete grids. The component chart IDs
 record the reconstruction's editorial segmentation.
+
+The gallery shows 10 visually checked reconstruction pairs. The
+[comparison ledger](books/comparisons.csv) links the original scan and
+reconstruction. Where available it records the historical concordance folio.
+Pairs with uncertain cell alignment appear without a difference overlay.
