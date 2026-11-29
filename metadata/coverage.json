@@ -1,0 +1,3882 @@
+{
+  "toolkit_revision": "b01139c3b76e56953350c69b91016346e196ed89",
+  "archive_item": "vinciolo1587lessinguliersbnfbtv1b86220548",
+  "pages": [
+    {
+      "page": "n0",
+      "scan_page_type": "Title",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n0/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        306,
+        396
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n1",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n1/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        768
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n2",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n2/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        768
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n3",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n3/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        768
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n4",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n4/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        656
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n5",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n5/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        680
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n6",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n6/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        687
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n7",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n7/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        684
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n8",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n8/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        651
+      ],
+      "candidates": [
+        {
+          "name": "n8_b1",
+          "box": [
+            73,
+            84,
+            459,
+            557
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 39,
+          "cols": 32,
+          "pitch_x": 12.1,
+          "pitch_y": 12.1,
+          "threshold": 0.702,
+          "uncertain": 339,
+          "fill": 0.381
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n9",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n9/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        684
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n10",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n10/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        651
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n11",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n11/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        663
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n12",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n12/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        653
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n13",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n13/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        663
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n14",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n14/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        653
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n15",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n15/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        663
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n16",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n16/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        653
+      ],
+      "candidates": [
+        {
+          "name": "n16_b1",
+          "box": [
+            94,
+            94,
+            453,
+            493
+          ],
+          "angle": -0.7000000000000064,
+          "rows": 17,
+          "cols": 17,
+          "pitch_x": 19.25,
+          "pitch_y": 19.25,
+          "threshold": 0.447,
+          "uncertain": 106,
+          "fill": 0.384
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n17",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n17/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        663
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n18",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n18/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        656
+      ],
+      "candidates": [
+        {
+          "name": "n18_b1",
+          "box": [
+            88,
+            97,
+            463,
+            541
+          ],
+          "angle": -0.35000000000000764,
+          "rows": 28,
+          "cols": 30,
+          "pitch_x": 11.61,
+          "pitch_y": 11.61,
+          "threshold": 0.416,
+          "uncertain": 229,
+          "fill": 0.423
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n19",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n19/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        668
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n20",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n20/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        658
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n21",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n21/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        668
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n22",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n22/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        658
+      ],
+      "candidates": [
+        {
+          "name": "n22_b1",
+          "box": [
+            74,
+            91,
+            441,
+            484
+          ],
+          "angle": -1.0000000000000053,
+          "rows": 22,
+          "cols": 26,
+          "pitch_x": 14.07,
+          "pitch_y": 14.07,
+          "threshold": 0.431,
+          "uncertain": 154,
+          "fill": 0.421
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n23",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n23/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        659
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n24",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n24/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        658
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n25",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n25/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        659
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n26",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n26/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        658
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n27",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n27/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        659
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n28",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n28/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        658
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n29",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n29/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        659
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n30",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n30/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        658
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n31",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n31/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        659
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n32",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n32/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        658
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n33",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n33/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        659
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n34",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n34/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        658
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n35",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n35/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        659
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n36",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n36/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        658
+      ],
+      "candidates": [
+        {
+          "name": "n36_b1",
+          "box": [
+            84,
+            94,
+            453,
+            534
+          ],
+          "angle": -1.9000000000000021,
+          "rows": 11,
+          "cols": 13,
+          "pitch_x": 25.46,
+          "pitch_y": 25.46,
+          "threshold": 0.384,
+          "uncertain": 53,
+          "fill": 0.259
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n37",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n37/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        668
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n38",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n38/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        655
+      ],
+      "candidates": [
+        {
+          "name": "n38_b1",
+          "box": [
+            79,
+            85,
+            459,
+            493
+          ],
+          "angle": -0.7000000000000064,
+          "rows": 24,
+          "cols": 29,
+          "pitch_x": 11.71,
+          "pitch_y": 11.71,
+          "threshold": 0.506,
+          "uncertain": 189,
+          "fill": 0.501
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n39",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n39/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n40",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n40/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        655
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n41",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n41/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n42",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n42/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        655
+      ],
+      "candidates": [
+        {
+          "name": "n42_b1",
+          "box": [
+            104,
+            92,
+            442,
+            548
+          ],
+          "angle": 0.8999999999999879,
+          "rows": 21,
+          "cols": 24,
+          "pitch_x": 14.41,
+          "pitch_y": 14.41,
+          "threshold": 0.592,
+          "uncertain": 86,
+          "fill": 0.482
+        },
+        {
+          "name": "n42_b2",
+          "box": [
+            104,
+            92,
+            442,
+            548
+          ],
+          "angle": 0.8999999999999879,
+          "rows": 10,
+          "cols": 24,
+          "pitch_x": 14.41,
+          "pitch_y": 14.41,
+          "threshold": 0.592,
+          "uncertain": 64,
+          "fill": 0.562
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n43",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n43/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n44",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n44/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        655
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n45",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n45/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n46",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n46/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        655
+      ],
+      "candidates": [
+        {
+          "name": "n46_b1",
+          "box": [
+            102,
+            87,
+            418,
+            529
+          ],
+          "angle": -0.5000000000000071,
+          "rows": 24,
+          "cols": 27,
+          "pitch_x": 11.45,
+          "pitch_y": 11.45,
+          "threshold": 0.565,
+          "uncertain": 104,
+          "fill": 0.48
+        },
+        {
+          "name": "n46_b2",
+          "box": [
+            102,
+            87,
+            418,
+            529
+          ],
+          "angle": -0.5000000000000071,
+          "rows": 11,
+          "cols": 25,
+          "pitch_x": 11.45,
+          "pitch_y": 11.45,
+          "threshold": 0.565,
+          "uncertain": 78,
+          "fill": 0.447
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n47",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n47/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n48",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n48/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        655
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n49",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n49/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n50",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n50/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        655
+      ],
+      "candidates": [
+        {
+          "name": "n50_b1",
+          "box": [
+            119,
+            86,
+            447,
+            506
+          ],
+          "angle": -0.9000000000000057,
+          "rows": 21,
+          "cols": 22,
+          "pitch_x": 15.11,
+          "pitch_y": 15.11,
+          "threshold": 0.62,
+          "uncertain": 78,
+          "fill": 0.489
+        },
+        {
+          "name": "n50_b2",
+          "box": [
+            119,
+            86,
+            447,
+            506
+          ],
+          "angle": -0.9000000000000057,
+          "rows": 6,
+          "cols": 22,
+          "pitch_x": 15.11,
+          "pitch_y": 15.11,
+          "threshold": 0.62,
+          "uncertain": 28,
+          "fill": 0.348
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n51",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n51/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n52",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n52/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        655
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n53",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n53/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n54",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n54/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        655
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n55",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n55/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n56",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n56/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        655
+      ],
+      "candidates": [
+        {
+          "name": "n56_b1",
+          "box": [
+            105,
+            94,
+            439,
+            443
+          ],
+          "angle": -1.400000000000004,
+          "rows": 5,
+          "cols": 16,
+          "pitch_x": 14.63,
+          "pitch_y": 14.63,
+          "threshold": 0.388,
+          "uncertain": 25,
+          "fill": 0.275
+        },
+        {
+          "name": "n56_b2",
+          "box": [
+            105,
+            94,
+            439,
+            443
+          ],
+          "angle": -1.400000000000004,
+          "rows": 11,
+          "cols": 20,
+          "pitch_x": 14.63,
+          "pitch_y": 14.63,
+          "threshold": 0.388,
+          "uncertain": 44,
+          "fill": 0.414
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n57",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n57/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n58",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n58/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        655
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n59",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n59/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n60",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n60/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        655
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n61",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n61/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n62",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n62/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        655
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n63",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n63/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n64",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n64/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        665
+      ],
+      "candidates": [
+        {
+          "name": "n64_b1",
+          "box": [
+            63,
+            93,
+            512,
+            544
+          ],
+          "angle": -2.0500000000000016,
+          "rows": 22,
+          "cols": 51,
+          "pitch_x": 8.71,
+          "pitch_y": 8.71,
+          "threshold": 0.51,
+          "uncertain": 232,
+          "fill": 0.486
+        },
+        {
+          "name": "n64_b2",
+          "box": [
+            63,
+            93,
+            512,
+            544
+          ],
+          "angle": -2.0500000000000016,
+          "rows": 22,
+          "cols": 51,
+          "pitch_x": 8.71,
+          "pitch_y": 8.71,
+          "threshold": 0.51,
+          "uncertain": 142,
+          "fill": 0.438
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n65",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n65/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n66",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n66/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        665
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n67",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n67/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n68",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n68/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        659
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n69",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n69/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n70",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n70/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        665
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n71",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n71/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n72",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n72/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        662
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n73",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n73/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n74",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n74/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        662
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n75",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n75/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n76",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n76/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        662
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n77",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n77/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n78",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n78/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        662
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n79",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n79/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n80",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n80/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        662
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n81",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n81/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n82",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n82/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        662
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n83",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n83/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n84",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n84/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        662
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n85",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n85/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n86",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n86/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        662
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n87",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n87/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n88",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n88/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        662
+      ],
+      "candidates": [
+        {
+          "name": "n88_b1",
+          "box": [
+            52,
+            94,
+            444,
+            542
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 22,
+          "cols": 20,
+          "pitch_x": 19.97,
+          "pitch_y": 19.97,
+          "threshold": 0.702,
+          "uncertain": 172,
+          "fill": 0.445
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n89",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n89/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [
+        {
+          "name": "n89_b1",
+          "box": [
+            68,
+            86,
+            453,
+            491
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 85,
+          "cols": 82,
+          "pitch_x": 4.64,
+          "pitch_y": 4.64,
+          "threshold": 0.725,
+          "uncertain": 1011,
+          "fill": 0.501
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n90",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n90/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        1024,
+        1324
+      ],
+      "candidates": [
+        {
+          "name": "n90_inverse",
+          "box": [
+            116,
+            189,
+            906,
+            965
+          ],
+          "angle": 0.75,
+          "rows": 74,
+          "cols": 74,
+          "pitch_x": 10.618,
+          "pitch_y": 10.468,
+          "uncertain": 129,
+          "fill": 0.415,
+          "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch",
+          "review_selected": true,
+          "grid_id": "vinciolo1587_90_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "standard_reading": {
+        "request_scale": 2,
+        "scan_dimensions": [
+          512,
+          662
+        ],
+        "status": "no automatic grid",
+        "candidates": []
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n91",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n91/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [
+        {
+          "name": "n91_b1",
+          "box": [
+            70,
+            85,
+            455,
+            491
+          ],
+          "angle": 0.3999999999999897,
+          "rows": 79,
+          "cols": 82,
+          "pitch_x": 4.68,
+          "pitch_y": 4.68,
+          "threshold": 0.71,
+          "uncertain": 333,
+          "fill": 0.484
+        },
+        {
+          "name": "n91_b2",
+          "box": [
+            70,
+            85,
+            455,
+            491
+          ],
+          "angle": 0.3999999999999897,
+          "rows": 6,
+          "cols": 82,
+          "pitch_x": 4.68,
+          "pitch_y": 4.68,
+          "threshold": 0.71,
+          "uncertain": 34,
+          "fill": 0.417
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "review_note": "Blank ruling or offset from the facing plate; excluded from counted-grid pass.",
+      "selection": "design page"
+    },
+    {
+      "page": "n92",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n92/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        1024,
+        1324
+      ],
+      "candidates": [
+        {
+          "name": "n92_inverse",
+          "box": [
+            143,
+            180,
+            931,
+            930
+          ],
+          "angle": -0.0,
+          "rows": 72,
+          "cols": 75,
+          "pitch_x": 10.627,
+          "pitch_y": 10.467,
+          "uncertain": 184,
+          "fill": 0.416,
+          "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch",
+          "review_selected": true,
+          "grid_id": "vinciolo1587_92_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "standard_reading": {
+        "request_scale": 2,
+        "scan_dimensions": [
+          512,
+          662
+        ],
+        "status": "no automatic grid",
+        "candidates": []
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n93",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n93/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        1024,
+        1322
+      ],
+      "candidates": [],
+      "status": "no publishable grid recovered on first pass",
+      "standard_reading": {
+        "request_scale": 2,
+        "scan_dimensions": [
+          512,
+          661
+        ],
+        "status": "candidate",
+        "candidates": [
+          {
+            "name": "n93_b1",
+            "box": [
+              57,
+              90,
+              440,
+              503
+            ],
+            "angle": -0.7000000000000064,
+            "rows": 57,
+            "cols": 72,
+            "pitch_x": 5.35,
+            "pitch_y": 5.35,
+            "threshold": 0.745,
+            "uncertain": 868,
+            "fill": 0.435
+          },
+          {
+            "name": "n93_b2",
+            "box": [
+              57,
+              90,
+              440,
+              503
+            ],
+            "angle": -0.7000000000000064,
+            "rows": 18,
+            "cols": 72,
+            "pitch_x": 5.35,
+            "pitch_y": 5.35,
+            "threshold": 0.745,
+            "uncertain": 406,
+            "fill": 0.547
+          }
+        ]
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n94",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n94/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        1024,
+        1312
+      ],
+      "candidates": [
+        {
+          "name": "n94_inverse",
+          "box": [
+            150,
+            173,
+            921,
+            900
+          ],
+          "angle": 0.2,
+          "rows": 70,
+          "cols": 73,
+          "pitch_x": 10.55,
+          "pitch_y": 10.37,
+          "uncertain": 117,
+          "fill": 0.357,
+          "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch",
+          "review_selected": true,
+          "grid_id": "vinciolo1587_94_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "standard_reading": {
+        "request_scale": 2,
+        "scan_dimensions": [
+          512,
+          656
+        ],
+        "status": "no automatic grid",
+        "candidates": []
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n95",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n95/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [
+        {
+          "name": "n95_b1",
+          "box": [
+            61,
+            89,
+            445,
+            501
+          ],
+          "angle": -0.9000000000000057,
+          "rows": 76,
+          "cols": 71,
+          "pitch_x": 5.43,
+          "pitch_y": 5.43,
+          "threshold": 0.737,
+          "uncertain": 705,
+          "fill": 0.539
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "review_note": "Blank ruling or offset from the facing plate; excluded from counted-grid pass.",
+      "selection": "design page"
+    },
+    {
+      "page": "n96",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n96/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        1024,
+        1315
+      ],
+      "candidates": [
+        {
+          "name": "n96_inverse",
+          "box": [
+            122,
+            167,
+            920,
+            926
+          ],
+          "angle": -1.4,
+          "rows": 73,
+          "cols": 76,
+          "pitch_x": 10.607,
+          "pitch_y": 10.447,
+          "uncertain": 121,
+          "fill": 0.412,
+          "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch",
+          "review_selected": true,
+          "grid_id": "vinciolo1587_96_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "standard_reading": {
+        "request_scale": 2,
+        "scan_dimensions": [
+          512,
+          658
+        ],
+        "status": "no automatic grid",
+        "candidates": []
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n97",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n97/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [
+        {
+          "name": "n97_b1",
+          "box": [
+            62,
+            86,
+            446,
+            489
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 82,
+          "cols": 81,
+          "pitch_x": 4.82,
+          "pitch_y": 4.82,
+          "threshold": 0.714,
+          "uncertain": 1021,
+          "fill": 0.508
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "review_note": "Blank ruling or offset from the facing plate; excluded from counted-grid pass.",
+      "selection": "design page"
+    },
+    {
+      "page": "n98",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n98/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        1024,
+        1315
+      ],
+      "candidates": [
+        {
+          "name": "n98_inverse",
+          "box": [
+            144,
+            399,
+            879,
+            932
+          ],
+          "angle": -0.7,
+          "rows": 51,
+          "cols": 70,
+          "pitch_x": 10.606,
+          "pitch_y": 10.416,
+          "uncertain": 10,
+          "fill": 0.45,
+          "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch",
+          "review_selected": true,
+          "grid_id": "vinciolo1587_98_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "standard_reading": {
+        "request_scale": 2,
+        "scan_dimensions": [
+          512,
+          658
+        ],
+        "status": "no automatic grid",
+        "candidates": []
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n99",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n99/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [
+        {
+          "name": "n99_b1",
+          "box": [
+            52,
+            81,
+            440,
+            491
+          ],
+          "angle": 1.0999999999999872,
+          "rows": 80,
+          "cols": 81,
+          "pitch_x": 4.84,
+          "pitch_y": 4.84,
+          "threshold": 0.694,
+          "uncertain": 702,
+          "fill": 0.551
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "review_note": "Blank ruling or offset from the facing plate; excluded from counted-grid pass.",
+      "selection": "design page"
+    },
+    {
+      "page": "n100",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n100/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        1024,
+        1315
+      ],
+      "candidates": [
+        {
+          "name": "n100_inverse",
+          "box": [
+            144,
+            178,
+            897,
+            993
+          ],
+          "angle": -0.0,
+          "rows": 77,
+          "cols": 72,
+          "pitch_x": 10.45,
+          "pitch_y": 10.5,
+          "uncertain": 164,
+          "fill": 0.389,
+          "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch",
+          "review_selected": true,
+          "grid_id": "vinciolo1587_100_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "standard_reading": {
+        "request_scale": 2,
+        "scan_dimensions": [
+          512,
+          658
+        ],
+        "status": "no automatic grid",
+        "candidates": []
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n101",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n101/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [
+        {
+          "name": "n101_b1",
+          "box": [
+            60,
+            87,
+            441,
+            494
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 66,
+          "cols": 71,
+          "pitch_x": 5.34,
+          "pitch_y": 5.34,
+          "threshold": 0.741,
+          "uncertain": 1040,
+          "fill": 0.443
+        },
+        {
+          "name": "n101_b2",
+          "box": [
+            60,
+            87,
+            441,
+            494
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 7,
+          "cols": 71,
+          "pitch_x": 5.34,
+          "pitch_y": 5.34,
+          "threshold": 0.741,
+          "uncertain": 137,
+          "fill": 0.714
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "review_note": "Blank ruling or offset from the facing plate; excluded from counted-grid pass.",
+      "selection": "design page"
+    },
+    {
+      "page": "n102",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n102/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        1024,
+        1332
+      ],
+      "candidates": [
+        {
+          "name": "n102_inverse",
+          "box": [
+            403,
+            184,
+            791,
+            660
+          ],
+          "angle": -0.35,
+          "rows": 45,
+          "cols": 36,
+          "pitch_x": 10.71,
+          "pitch_y": 10.53,
+          "uncertain": 0,
+          "fill": 0.443,
+          "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch",
+          "review_selected": false,
+          "review_note": "Partial or composite reading; revisit the crop before publishing."
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "standard_reading": {
+        "request_scale": 2,
+        "scan_dimensions": [
+          512,
+          666
+        ],
+        "status": "no automatic grid",
+        "candidates": []
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n103",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n103/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [
+        {
+          "name": "n103_b1",
+          "box": [
+            63,
+            87,
+            445,
+            498
+          ],
+          "angle": -0.6000000000000068,
+          "rows": 75,
+          "cols": 71,
+          "pitch_x": 5.34,
+          "pitch_y": 5.34,
+          "threshold": 0.722,
+          "uncertain": 1327,
+          "fill": 0.412
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "review_note": "Blank ruling or offset from the facing plate; excluded from counted-grid pass.",
+      "selection": "design page"
+    },
+    {
+      "page": "n104",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n104/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        1024,
+        1332
+      ],
+      "candidates": [
+        {
+          "name": "n104_inverse",
+          "box": [
+            180,
+            194,
+            807,
+            964
+          ],
+          "angle": 0.95,
+          "rows": 84,
+          "cols": 68,
+          "pitch_x": 9.15,
+          "pitch_y": 9.41,
+          "uncertain": 1004,
+          "fill": 0.343,
+          "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch",
+          "review_selected": false,
+          "review_note": "Partial or composite reading; revisit the crop before publishing."
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "standard_reading": {
+        "request_scale": 2,
+        "scan_dimensions": [
+          512,
+          666
+        ],
+        "status": "no automatic grid",
+        "candidates": []
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n105",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n105/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [
+        {
+          "name": "n105_b1",
+          "box": [
+            61,
+            88,
+            445,
+            493
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 85,
+          "cols": 81,
+          "pitch_x": 4.83,
+          "pitch_y": 4.83,
+          "threshold": 0.69,
+          "uncertain": 2281,
+          "fill": 0.53
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "review_note": "Blank ruling or offset from the facing plate; excluded from counted-grid pass.",
+      "selection": "design page"
+    },
+    {
+      "page": "n106",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n106/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        1024,
+        1332
+      ],
+      "candidates": [
+        {
+          "name": "n106_inverse",
+          "box": [
+            114,
+            237,
+            934,
+            997
+          ],
+          "angle": -0.0,
+          "rows": 80,
+          "cols": 81,
+          "pitch_x": 10.251,
+          "pitch_y": 9.411,
+          "uncertain": 600,
+          "fill": 0.444,
+          "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch",
+          "review_selected": true,
+          "grid_id": "vinciolo1587_106_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "standard_reading": {
+        "request_scale": 2,
+        "scan_dimensions": [
+          512,
+          666
+        ],
+        "status": "no automatic grid",
+        "candidates": []
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n107",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n107/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [
+        {
+          "name": "n107_b1",
+          "box": [
+            60,
+            81,
+            446,
+            488
+          ],
+          "angle": 0.3999999999999897,
+          "rows": 87,
+          "cols": 82,
+          "pitch_x": 4.69,
+          "pitch_y": 4.69,
+          "threshold": 0.686,
+          "uncertain": 922,
+          "fill": 0.466
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "review_note": "Blank ruling or offset from the facing plate; excluded from counted-grid pass.",
+      "selection": "design page"
+    },
+    {
+      "page": "n108",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n108/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        1024,
+        1332
+      ],
+      "candidates": [
+        {
+          "name": "n108_inverse",
+          "box": [
+            109,
+            237,
+            928,
+            1036
+          ],
+          "angle": -0.0,
+          "rows": 74,
+          "cols": 71,
+          "pitch_x": 11.644,
+          "pitch_y": 10.664,
+          "uncertain": 737,
+          "fill": 0.461,
+          "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch",
+          "review_selected": true,
+          "grid_id": "vinciolo1587_108_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "standard_reading": {
+        "request_scale": 2,
+        "scan_dimensions": [
+          512,
+          666
+        ],
+        "status": "no automatic grid",
+        "candidates": []
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n109",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n109/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [
+        {
+          "name": "n109_b1",
+          "box": [
+            62,
+            84,
+            443,
+            493
+          ],
+          "angle": -0.4500000000000073,
+          "rows": 76,
+          "cols": 70,
+          "pitch_x": 5.34,
+          "pitch_y": 5.34,
+          "threshold": 0.725,
+          "uncertain": 1534,
+          "fill": 0.444
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "review_note": "Blank ruling or offset from the facing plate; excluded from counted-grid pass.",
+      "selection": "design page"
+    },
+    {
+      "page": "n110",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n110/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        1024,
+        1332
+      ],
+      "candidates": [
+        {
+          "name": "n110_inverse",
+          "box": [
+            104,
+            246,
+            918,
+            1036
+          ],
+          "angle": -0.0,
+          "rows": 68,
+          "cols": 70,
+          "pitch_x": 11.699,
+          "pitch_y": 11.819,
+          "uncertain": 506,
+          "fill": 0.387,
+          "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch",
+          "review_selected": true,
+          "grid_id": "vinciolo1587_110_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "standard_reading": {
+        "request_scale": 2,
+        "scan_dimensions": [
+          512,
+          666
+        ],
+        "status": "no automatic grid",
+        "candidates": []
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n111",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n111/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [
+        {
+          "name": "n111_b1",
+          "box": [
+            62,
+            90,
+            446,
+            502
+          ],
+          "angle": -0.9000000000000057,
+          "rows": 76,
+          "cols": 72,
+          "pitch_x": 5.34,
+          "pitch_y": 5.34,
+          "threshold": 0.745,
+          "uncertain": 1061,
+          "fill": 0.428
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "review_note": "Blank ruling or offset from the facing plate; excluded from counted-grid pass.",
+      "selection": "design page"
+    },
+    {
+      "page": "n112",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n112/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        1024,
+        1332
+      ],
+      "candidates": [
+        {
+          "name": "n112_inverse",
+          "box": [
+            114,
+            200,
+            934,
+            1006
+          ],
+          "angle": -0.45,
+          "rows": 77,
+          "cols": 75,
+          "pitch_x": 10.773,
+          "pitch_y": 10.433,
+          "uncertain": 625,
+          "fill": 0.459,
+          "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch",
+          "review_selected": true,
+          "grid_id": "vinciolo1587_112_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "standard_reading": {
+        "request_scale": 2,
+        "scan_dimensions": [
+          512,
+          666
+        ],
+        "status": "no automatic grid",
+        "candidates": []
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n113",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n113/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [
+        {
+          "name": "n113_b1",
+          "box": [
+            59,
+            96,
+            444,
+            498
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 84,
+          "cols": 81,
+          "pitch_x": 4.82,
+          "pitch_y": 4.82,
+          "threshold": 0.702,
+          "uncertain": 1090,
+          "fill": 0.509
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "review_note": "Blank ruling or offset from the facing plate; excluded from counted-grid pass.",
+      "selection": "design page"
+    },
+    {
+      "page": "n114",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n114/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        1024,
+        1332
+      ],
+      "candidates": [
+        {
+          "name": "n114_inverse",
+          "box": [
+            115,
+            182,
+            938,
+            1000
+          ],
+          "angle": -1.05,
+          "rows": 73,
+          "cols": 77,
+          "pitch_x": 10.816,
+          "pitch_y": 11.186,
+          "uncertain": 520,
+          "fill": 0.457,
+          "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch",
+          "review_selected": true,
+          "grid_id": "vinciolo1587_114_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "standard_reading": {
+        "request_scale": 2,
+        "scan_dimensions": [
+          512,
+          666
+        ],
+        "status": "no automatic grid",
+        "candidates": []
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n115",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n115/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [
+        {
+          "name": "n115_b1",
+          "box": [
+            52,
+            82,
+            440,
+            488
+          ],
+          "angle": 0.6999999999999886,
+          "rows": 81,
+          "cols": 81,
+          "pitch_x": 4.85,
+          "pitch_y": 4.85,
+          "threshold": 0.682,
+          "uncertain": 706,
+          "fill": 0.515
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "review_note": "Blank ruling or offset from the facing plate; excluded from counted-grid pass.",
+      "selection": "design page"
+    },
+    {
+      "page": "n116",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n116/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        1024,
+        1354
+      ],
+      "candidates": [
+        {
+          "name": "n116_inverse",
+          "box": [
+            101,
+            195,
+            939,
+            1041
+          ],
+          "angle": 0.6,
+          "rows": 84,
+          "cols": 74,
+          "pitch_x": 11.128,
+          "pitch_y": 10.338,
+          "uncertain": 820,
+          "fill": 0.458,
+          "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch",
+          "review_selected": true,
+          "grid_id": "vinciolo1587_116_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "standard_reading": {
+        "request_scale": 2,
+        "scan_dimensions": [
+          512,
+          677
+        ],
+        "status": "no automatic grid",
+        "candidates": []
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n117",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n117/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [
+        {
+          "name": "n117_b1",
+          "box": [
+            65,
+            82,
+            446,
+            493
+          ],
+          "angle": -0.9000000000000057,
+          "rows": 77,
+          "cols": 72,
+          "pitch_x": 5.31,
+          "pitch_y": 5.31,
+          "threshold": 0.733,
+          "uncertain": 955,
+          "fill": 0.447
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "review_note": "Blank ruling or offset from the facing plate; excluded from counted-grid pass.",
+      "selection": "design page"
+    },
+    {
+      "page": "n118",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n118/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        1024,
+        1331
+      ],
+      "candidates": [
+        {
+          "name": "n118_inverse",
+          "box": [
+            126,
+            200,
+            944,
+            1033
+          ],
+          "angle": -0.0,
+          "rows": 66,
+          "cols": 65,
+          "pitch_x": 12.552,
+          "pitch_y": 12.792,
+          "uncertain": 381,
+          "fill": 0.436,
+          "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch",
+          "review_selected": true,
+          "grid_id": "vinciolo1587_118_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "standard_reading": {
+        "request_scale": 2,
+        "scan_dimensions": [
+          512,
+          666
+        ],
+        "status": "no automatic grid",
+        "candidates": []
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n119",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n119/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [
+        {
+          "name": "n119_b1",
+          "box": [
+            70,
+            88,
+            451,
+            499
+          ],
+          "angle": -0.7500000000000062,
+          "rows": 77,
+          "cols": 71,
+          "pitch_x": 5.34,
+          "pitch_y": 5.34,
+          "threshold": 0.722,
+          "uncertain": 1377,
+          "fill": 0.446
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "review_note": "Blank ruling or offset from the facing plate; excluded from counted-grid pass.",
+      "selection": "design page"
+    },
+    {
+      "page": "n120",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n120/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        1024,
+        1329
+      ],
+      "candidates": [
+        {
+          "name": "n120_inverse",
+          "box": [
+            132,
+            168,
+            898,
+            1001
+          ],
+          "angle": -1.2,
+          "rows": 53,
+          "cols": 53,
+          "pitch_x": 14.804,
+          "pitch_y": 15.744,
+          "uncertain": 90,
+          "fill": 0.414,
+          "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch",
+          "review_selected": true,
+          "grid_id": "vinciolo1587_120_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "standard_reading": {
+        "request_scale": 2,
+        "scan_dimensions": [
+          512,
+          665
+        ],
+        "status": "no automatic grid",
+        "candidates": []
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n121",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n121/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [
+        {
+          "name": "n121_b1",
+          "box": [
+            58,
+            81,
+            448,
+            490
+          ],
+          "angle": 1.0499999999999874,
+          "rows": 80,
+          "cols": 80,
+          "pitch_x": 4.85,
+          "pitch_y": 4.85,
+          "threshold": 0.706,
+          "uncertain": 190,
+          "fill": 0.566
+        },
+        {
+          "name": "n121_b2",
+          "box": [
+            58,
+            81,
+            448,
+            490
+          ],
+          "angle": 1.0499999999999874,
+          "rows": 4,
+          "cols": 80,
+          "pitch_x": 4.85,
+          "pitch_y": 4.85,
+          "threshold": 0.706,
+          "uncertain": 116,
+          "fill": 0.613
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "review_note": "Blank ruling or offset from the facing plate; excluded from counted-grid pass.",
+      "selection": "design page"
+    },
+    {
+      "page": "n122",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n122/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        1024,
+        1329
+      ],
+      "candidates": [
+        {
+          "name": "n122_inverse",
+          "box": [
+            136,
+            176,
+            904,
+            994
+          ],
+          "angle": -0.0,
+          "rows": 53,
+          "cols": 53,
+          "pitch_x": 14.886,
+          "pitch_y": 15.306,
+          "uncertain": 133,
+          "fill": 0.393,
+          "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch",
+          "review_selected": true,
+          "grid_id": "vinciolo1587_122_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "standard_reading": {
+        "request_scale": 2,
+        "scan_dimensions": [
+          512,
+          665
+        ],
+        "status": "no automatic grid",
+        "candidates": []
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n123",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n123/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [
+        {
+          "name": "n123_b1",
+          "box": [
+            60,
+            87,
+            447,
+            493
+          ],
+          "angle": 0.599999999999989,
+          "rows": 35,
+          "cols": 33,
+          "pitch_x": 11.55,
+          "pitch_y": 11.55,
+          "threshold": 0.694,
+          "uncertain": 3,
+          "fill": 0.423
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "review_note": "Blank ruling or offset from the facing plate; excluded from counted-grid pass.",
+      "selection": "design page"
+    },
+    {
+      "page": "n124",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n124/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        1024,
+        1329
+      ],
+      "candidates": [
+        {
+          "name": "n124_inverse",
+          "box": [
+            152,
+            180,
+            914,
+            1011
+          ],
+          "angle": -0.9,
+          "rows": 54,
+          "cols": 53,
+          "pitch_x": 14.776,
+          "pitch_y": 15.256,
+          "uncertain": 192,
+          "fill": 0.413,
+          "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch",
+          "review_selected": true,
+          "grid_id": "vinciolo1587_124_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "standard_reading": {
+        "request_scale": 2,
+        "scan_dimensions": [
+          512,
+          665
+        ],
+        "status": "no automatic grid",
+        "candidates": []
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n125",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n125/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [
+        {
+          "name": "n125_b1",
+          "box": [
+            56,
+            87,
+            438,
+            497
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 76,
+          "cols": 70,
+          "pitch_x": 5.34,
+          "pitch_y": 5.34,
+          "threshold": 0.757,
+          "uncertain": 1915,
+          "fill": 0.446
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "review_note": "Blank ruling or offset from the facing plate; excluded from counted-grid pass.",
+      "selection": "design page"
+    },
+    {
+      "page": "n126",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n126/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        1024,
+        1329
+      ],
+      "candidates": [
+        {
+          "name": "n126_inverse",
+          "box": [
+            144,
+            172,
+            906,
+            1028
+          ],
+          "angle": -0.3,
+          "rows": 56,
+          "cols": 53,
+          "pitch_x": 14.812,
+          "pitch_y": 15.292,
+          "uncertain": 155,
+          "fill": 0.364,
+          "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch",
+          "review_selected": true,
+          "grid_id": "vinciolo1587_126_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "standard_reading": {
+        "request_scale": 2,
+        "scan_dimensions": [
+          512,
+          665
+        ],
+        "status": "no automatic grid",
+        "candidates": []
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n127",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n127/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [
+        {
+          "name": "n127_b1",
+          "box": [
+            56,
+            83,
+            437,
+            493
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 57,
+          "cols": 70,
+          "pitch_x": 5.32,
+          "pitch_y": 5.32,
+          "threshold": 0.741,
+          "uncertain": 1039,
+          "fill": 0.419
+        },
+        {
+          "name": "n127_b2",
+          "box": [
+            56,
+            83,
+            437,
+            493
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 17,
+          "cols": 70,
+          "pitch_x": 5.32,
+          "pitch_y": 5.32,
+          "threshold": 0.741,
+          "uncertain": 220,
+          "fill": 0.683
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "review_note": "Blank ruling or offset from the facing plate; excluded from counted-grid pass.",
+      "selection": "design page"
+    },
+    {
+      "page": "n128",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n128/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        1024,
+        1338
+      ],
+      "candidates": [
+        {
+          "name": "n128_inverse",
+          "box": [
+            110,
+            170,
+            936,
+            970
+          ],
+          "angle": -0.0,
+          "rows": 101,
+          "cols": 103,
+          "pitch_x": 7.916,
+          "pitch_y": 7.816,
+          "uncertain": 1531,
+          "fill": 0.465,
+          "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch",
+          "review_selected": true,
+          "grid_id": "vinciolo1587_128_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "standard_reading": {
+        "request_scale": 2,
+        "scan_dimensions": [
+          512,
+          669
+        ],
+        "status": "no automatic grid",
+        "candidates": []
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n129",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n129/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [
+        {
+          "name": "n129_b1",
+          "box": [
+            50,
+            79,
+            437,
+            485
+          ],
+          "angle": 0.9999999999999876,
+          "rows": 80,
+          "cols": 80,
+          "pitch_x": 4.83,
+          "pitch_y": 4.83,
+          "threshold": 0.694,
+          "uncertain": 362,
+          "fill": 0.535
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "review_note": "Blank ruling or offset from the facing plate; excluded from counted-grid pass.",
+      "selection": "design page"
+    },
+    {
+      "page": "n130",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n130/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        1024,
+        1338
+      ],
+      "candidates": [
+        {
+          "name": "n130_inverse",
+          "box": [
+            112,
+            171,
+            940,
+            973
+          ],
+          "angle": -0.85,
+          "rows": 68,
+          "cols": 68,
+          "pitch_x": 12.422,
+          "pitch_y": 11.772,
+          "uncertain": 626,
+          "fill": 0.404,
+          "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch",
+          "review_selected": true,
+          "grid_id": "vinciolo1587_130_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "standard_reading": {
+        "request_scale": 2,
+        "scan_dimensions": [
+          512,
+          669
+        ],
+        "status": "no automatic grid",
+        "candidates": []
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n131",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n131/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [
+        {
+          "name": "n131_b1",
+          "box": [
+            45,
+            82,
+            434,
+            490
+          ],
+          "angle": 0.9499999999999877,
+          "rows": 71,
+          "cols": 80,
+          "pitch_x": 4.96,
+          "pitch_y": 4.96,
+          "threshold": 0.682,
+          "uncertain": 374,
+          "fill": 0.558
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "review_note": "Blank ruling or offset from the facing plate; excluded from counted-grid pass.",
+      "selection": "design page"
+    },
+    {
+      "page": "n132",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n132/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        1024,
+        1339
+      ],
+      "candidates": [
+        {
+          "name": "n132_inverse",
+          "box": [
+            110,
+            263,
+            936,
+            998
+          ],
+          "angle": -0.0,
+          "rows": 69,
+          "cols": 73,
+          "pitch_x": 11.473,
+          "pitch_y": 10.733,
+          "uncertain": 429,
+          "fill": 0.517,
+          "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch",
+          "review_selected": true,
+          "grid_id": "vinciolo1587_132_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "standard_reading": {
+        "request_scale": 2,
+        "scan_dimensions": [
+          512,
+          670
+        ],
+        "status": "no automatic grid",
+        "candidates": []
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n133",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n133/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [
+        {
+          "name": "n133_b1",
+          "box": [
+            57,
+            87,
+            438,
+            495
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 75,
+          "cols": 71,
+          "pitch_x": 5.33,
+          "pitch_y": 5.33,
+          "threshold": 0.741,
+          "uncertain": 1909,
+          "fill": 0.42
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "review_note": "Blank ruling or offset from the facing plate; excluded from counted-grid pass.",
+      "selection": "design page"
+    },
+    {
+      "page": "n134",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n134/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        1024,
+        1354
+      ],
+      "candidates": [
+        {
+          "name": "n134_inverse",
+          "box": [
+            102,
+            169,
+            937,
+            976
+          ],
+          "angle": -0.3,
+          "rows": 78,
+          "cols": 81,
+          "pitch_x": 10.327,
+          "pitch_y": 10.507,
+          "uncertain": 960,
+          "fill": 0.431,
+          "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch",
+          "review_selected": true,
+          "grid_id": "vinciolo1587_134_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "standard_reading": {
+        "request_scale": 2,
+        "scan_dimensions": [
+          512,
+          677
+        ],
+        "status": "no automatic grid",
+        "candidates": []
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n135",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n135/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [
+        {
+          "name": "n135_b1",
+          "box": [
+            64,
+            80,
+            445,
+            489
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 75,
+          "cols": 70,
+          "pitch_x": 5.34,
+          "pitch_y": 5.34,
+          "threshold": 0.729,
+          "uncertain": 2258,
+          "fill": 0.445
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "review_note": "Blank ruling or offset from the facing plate; excluded from counted-grid pass.",
+      "selection": "design page"
+    },
+    {
+      "page": "n136",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n136/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        1024,
+        1354
+      ],
+      "candidates": [
+        {
+          "name": "n136_inverse",
+          "box": [
+            123,
+            176,
+            959,
+            961
+          ],
+          "angle": -0.3,
+          "rows": 54,
+          "cols": 53,
+          "pitch_x": 15.66,
+          "pitch_y": 14.86,
+          "uncertain": 159,
+          "fill": 0.379,
+          "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch",
+          "review_selected": true,
+          "grid_id": "vinciolo1587_136_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "standard_reading": {
+        "request_scale": 2,
+        "scan_dimensions": [
+          512,
+          677
+        ],
+        "status": "no automatic grid",
+        "candidates": []
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n137",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n137/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [
+        {
+          "name": "n137_b1",
+          "box": [
+            50,
+            81,
+            436,
+            485
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 84,
+          "cols": 81,
+          "pitch_x": 4.85,
+          "pitch_y": 4.85,
+          "threshold": 0.69,
+          "uncertain": 1845,
+          "fill": 0.524
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "review_note": "Blank ruling or offset from the facing plate; excluded from counted-grid pass.",
+      "selection": "design page"
+    },
+    {
+      "page": "n138",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n138/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        1024,
+        1344
+      ],
+      "candidates": [
+        {
+          "name": "n138_inverse",
+          "box": [
+            150,
+            177,
+            939,
+            1043
+          ],
+          "angle": -0.6,
+          "rows": 51,
+          "cols": 47,
+          "pitch_x": 16.679,
+          "pitch_y": 17.509,
+          "uncertain": 113,
+          "fill": 0.425,
+          "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch",
+          "review_selected": false,
+          "review_note": "Partial or composite reading; revisit the crop before publishing."
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "standard_reading": {
+        "request_scale": 2,
+        "scan_dimensions": [
+          512,
+          672
+        ],
+        "status": "no automatic grid",
+        "candidates": []
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n139",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n139/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [
+        {
+          "name": "n139_b1",
+          "box": [
+            50,
+            85,
+            434,
+            488
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 62,
+          "cols": 76,
+          "pitch_x": 5.25,
+          "pitch_y": 5.25,
+          "threshold": 0.694,
+          "uncertain": 373,
+          "fill": 0.491
+        },
+        {
+          "name": "n139_b2",
+          "box": [
+            50,
+            85,
+            434,
+            488
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 14,
+          "cols": 76,
+          "pitch_x": 5.25,
+          "pitch_y": 5.25,
+          "threshold": 0.694,
+          "uncertain": 411,
+          "fill": 0.442
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "review_note": "Blank ruling or offset from the facing plate; excluded from counted-grid pass.",
+      "selection": "design page"
+    },
+    {
+      "page": "n140",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n140/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        1024,
+        1354
+      ],
+      "candidates": [
+        {
+          "name": "n140_inverse",
+          "box": [
+            84,
+            183,
+            915,
+            980
+          ],
+          "angle": -0.8,
+          "rows": 54,
+          "cols": 53,
+          "pitch_x": 15.592,
+          "pitch_y": 14.942,
+          "uncertain": 147,
+          "fill": 0.37,
+          "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch",
+          "review_selected": true,
+          "grid_id": "vinciolo1587_140_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "standard_reading": {
+        "request_scale": 2,
+        "scan_dimensions": [
+          512,
+          677
+        ],
+        "status": "no automatic grid",
+        "candidates": []
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n141",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n141/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [
+        {
+          "name": "n141_b1",
+          "box": [
+            72,
+            84,
+            454,
+            494
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 76,
+          "cols": 71,
+          "pitch_x": 5.36,
+          "pitch_y": 5.36,
+          "threshold": 0.729,
+          "uncertain": 1721,
+          "fill": 0.405
+        }
+      ],
+      "status": "no publishable grid recovered on first pass",
+      "review_note": "Blank ruling or offset from the facing plate; excluded from counted-grid pass.",
+      "selection": "design page"
+    },
+    {
+      "page": "n142",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n142/mode/1up",
+      "request_scale": 1,
+      "scan_dimensions": [
+        1024,
+        1340
+      ],
+      "candidates": [
+        {
+          "name": "n142_inverse",
+          "box": [
+            89,
+            180,
+            887,
+            943
+          ],
+          "angle": -0.0,
+          "rows": 72,
+          "cols": 74,
+          "pitch_x": 10.856,
+          "pitch_y": 10.606,
+          "uncertain": 110,
+          "fill": 0.419,
+          "preprocessing": "inverted crop; gray percentiles 5 and 88; independent axis pitch",
+          "review_selected": true,
+          "grid_id": "vinciolo1587_142_p1"
+        }
+      ],
+      "status": "first-pass grid available",
+      "standard_reading": {
+        "request_scale": 2,
+        "scan_dimensions": [
+          512,
+          670
+        ],
+        "status": "no automatic grid",
+        "candidates": []
+      },
+      "selection": "design page"
+    },
+    {
+      "page": "n143",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n143/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [
+        {
+          "name": "n143_b1",
+          "box": [
+            76,
+            82,
+            458,
+            492
+          ],
+          "angle": -0.4500000000000073,
+          "rows": 60,
+          "cols": 71,
+          "pitch_x": 5.36,
+          "pitch_y": 5.36,
+          "threshold": 0.745,
+          "uncertain": 440,
+          "fill": 0.371
+        },
+        {
+          "name": "n143_b2",
+          "box": [
+            76,
+            82,
+            458,
+            492
+          ],
+          "angle": -0.4500000000000073,
+          "rows": 16,
+          "cols": 70,
+          "pitch_x": 5.36,
+          "pitch_y": 5.36,
+          "threshold": 0.745,
+          "uncertain": 210,
+          "fill": 0.518
+        }
+      ],
+      "status": "candidate",
+      "review_note": "Blank ruling or offset from the facing plate; excluded from counted-grid pass.",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n144",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n144/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        670
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n145",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n145/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [
+        {
+          "name": "n145_b1",
+          "box": [
+            61,
+            79,
+            447,
+            485
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 86,
+          "cols": 81,
+          "pitch_x": 4.7,
+          "pitch_y": 4.7,
+          "threshold": 0.718,
+          "uncertain": 1028,
+          "fill": 0.508
+        }
+      ],
+      "status": "candidate",
+      "review_note": "Blank ruling or offset from the facing plate; excluded from counted-grid pass.",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n146",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n146/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        670
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n147",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n147/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [
+        {
+          "name": "n147_b1",
+          "box": [
+            59,
+            91,
+            446,
+            498
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 84,
+          "cols": 81,
+          "pitch_x": 4.88,
+          "pitch_y": 4.88,
+          "threshold": 0.698,
+          "uncertain": 1866,
+          "fill": 0.504
+        }
+      ],
+      "status": "candidate",
+      "review_note": "Blank ruling or offset from the facing plate; excluded from counted-grid pass.",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n148",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n148/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        670
+      ],
+      "candidates": [
+        {
+          "name": "n148_b1",
+          "box": [
+            90,
+            95,
+            394,
+            465
+          ],
+          "angle": -0.7000000000000064,
+          "rows": 35,
+          "cols": 29,
+          "pitch_x": 10.72,
+          "pitch_y": 10.72,
+          "threshold": 0.584,
+          "uncertain": 344,
+          "fill": 0.669
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n149",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n149/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [
+        {
+          "name": "n149_b1",
+          "box": [
+            61,
+            91,
+            445,
+            503
+          ],
+          "angle": -0.8500000000000059,
+          "rows": 71,
+          "cols": 67,
+          "pitch_x": 5.74,
+          "pitch_y": 5.74,
+          "threshold": 0.725,
+          "uncertain": 1532,
+          "fill": 0.605
+        }
+      ],
+      "status": "candidate",
+      "review_note": "Blank ruling or offset from the facing plate; excluded from counted-grid pass.",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n150",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n150/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        670
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n151",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n151/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        661
+      ],
+      "candidates": [
+        {
+          "name": "n151_b1",
+          "box": [
+            64,
+            80,
+            452,
+            503
+          ],
+          "angle": -1.2000000000000046,
+          "rows": 74,
+          "cols": 72,
+          "pitch_x": 5.41,
+          "pitch_y": 5.41,
+          "threshold": 0.745,
+          "uncertain": 1230,
+          "fill": 0.443
+        }
+      ],
+      "status": "candidate",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n152",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n152/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        670
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n153",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n153/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        671
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n154",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n154/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        660
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n155",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n155/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        644
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    },
+    {
+      "page": "n156",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548/page/n156/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        512,
+        5314
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "outside first-pass counted selection"
+    }
+  ]
+}

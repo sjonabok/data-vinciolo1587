@@ -1,0 +1,43 @@
+{
+  "identifier": "vinciolo1587lessinguliersbnfbtv1b86220548",
+  "mediatype": "texts",
+  "collection": [
+    "early-modern-embroidery-and-lace-pattern-books",
+    "folkscanomy_art",
+    "folkscanomy"
+  ],
+  "creator": "Vinciolo, Federico de",
+  "date": "1587",
+  "description": "<span style=\"font-size:11pt;line-height:107%;font-family:Arial, sans-serif;color:#333333;\">In the collections of the Bibliothèque nationale de\nFrance (BNF; </span><span style=\"font-size:11pt;line-height:107%;font-family:Calibri, sans-serif;\"><a href=\"https://www.bnf.fr/\" rel=\"ugc nofollow\"><span style=\"font-family:Arial, sans-serif;\">https://www.bnf.fr</span></a></span><span style=\"font-size:11pt;line-height:107%;font-family:Arial, sans-serif;color:#333333;\">).<br />\nContact this institution for additional information about use permissions.</span>",
+  "language": "fre",
+  "licenseurl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "scanner": "Internet Archive HTML5 Uploader 1.6.4",
+  "subject": [
+    "Embroidery",
+    "Lace and lace making",
+    "Needle work",
+    "Paris",
+    "Pattern book",
+    "Weaving"
+  ],
+  "title": "Les singuliers et nouveaux pourtraicts pour les ouvrages de lingerie. Nouvellement augmentez de plusieurs differens portraits servans de patrons à faire toutes sortes de poincts couppé, lacis, & autres reseau de poinct conté... Le tout inventé, au proffit & contentement des nobles dames & damoiselles... Par le seigneur Federic de Vinciolo Venitien. A Paris, par Jean le Clerc le jeune, ruë Chartriere, au Chef sainct Denis, pres le college de Coqueret. Avec privilege du Roy. 1587",
+  "publicdate": "2019-10-12 23:52:03",
+  "uploader": "helen.houghcollins@gmail.com",
+  "addeddate": "2019-10-12 23:52:03",
+  "identifier-access": "http://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548",
+  "identifier-ark": "ark:/13960/t19m29g38",
+  "year": "1587",
+  "backup_location": "ia907003_21",
+  "ppi": "72",
+  "ocr": "tesseract 4.1.1",
+  "ocr_parameters": "-l fra",
+  "ocr_module_version": "0.0.8",
+  "ocr_detected_script": "Cyrillic",
+  "ocr_detected_script_conf": "0.9506",
+  "ocr_detected_lang": "fr",
+  "ocr_detected_lang_conf": "1.0000",
+  "collection_added": [
+    "folkscanomy_art",
+    "folkscanomy"
+  ]
+}
