@@ -24,3 +24,14 @@ The gallery shows 10 visually checked reconstruction pairs. The
 [comparison ledger](books/comparisons.csv) links the original scan and
 reconstruction. Where available it records the historical concordance folio.
 Pairs with uncertain cell alignment appear without a difference overlay.
+
+## Licence
+
+The grids, previews and metadata in this repository are released under the
+[Creative Commons Attribution 4.0 International licence (CC BY 4.0)](LICENSE).
+Credit: *Helga Ingimundardóttir, Háskóli Íslands (HiDef Textiles)*, and name the
+source shown above.
+
+The source manuscript or book is in the public domain. Photographs and scans of it
+are not covered by this licence: they keep the terms of the institution that holds
+them, as stated above.
