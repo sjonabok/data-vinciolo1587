@@ -1,14 +1,14 @@
 # Les Singuliers et Nouveaux Pourtraicts (1587)
 
-The [draft TXT gallery](https://hideftextiles.github.io/sjonabok-data-vinciolo1587/) contains 27 draft grids from 24 pages. The first-pass report covers all 157 scan pages. Candidate grid fit and motif boundaries still need review.
+The [draft TXT gallery](https://sjonabok.github.io/data-vinciolo1587/) contains 27 draft grids from 24 pages. The first-pass report covers all 157 scan pages. Candidate grid fit and motif boundaries still need review.
 
 This is the 1587 BnF edition cited in the CEPR concordance. The 1588 Met dataset represents a later edition. Archive leaf numbers identify scan images.
 
 [Scan and copy IDs](books/scans.csv) identify each physical copy and its scan. [Chart source links](books/chart_sources.csv) attach readings to the source page. Future scans of this edition can be added to the same tables using a different scan ID.
 
-We read the [Internet Archive scan](https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548) through its page download endpoint, requesting scale 2 for the Clark readings and scale 1 for the BnF inverted-crop readings. The [coverage ledger](metadata/coverage.json) records actual resolutions, exclusions and reader results. The [Sjónabók woodcut reader](https://github.com/HiDefTextiles/Sjonabok/tree/b01139c3b76e56953350c69b91016346e196ed89/books/woodcut.py) produced counted-grid candidates. The chart ledger identifies the layout per grid. For the BnF scan, the retry cropped the dense plate, inverted its grayscale values using the fifth and 88th percentiles of the crop, then fit horizontal and vertical pitch independently.
+We read the [Internet Archive scan](https://archive.org/details/vinciolo1587lessinguliersbnfbtv1b86220548) through its page download endpoint, requesting scale 2 for the Clark readings and scale 1 for the BnF inverted-crop readings. The [coverage ledger](metadata/coverage.json) records actual resolutions, exclusions and reader results. The [Sjónabók woodcut reader](https://github.com/sjonabok/Sjonabok/tree/b01139c3b76e56953350c69b91016346e196ed89/books/woodcut.py) produced counted-grid candidates. The chart ledger identifies the layout per grid. For the BnF scan, the retry cropped the dense plate, inverted its grayscale values using the fifth and 88th percentiles of the crop, then fit horizontal and vertical pitch independently.
 
-[Edition candidates](books/edition_candidates.csv) lists the folios for this copy cited in *Vinciolo—36 Years*. Folio and cell-level matching remain to be reviewed. The [1588 dataset](https://github.com/HiDefTextiles/sjonabok-data-vinciolo1588) covers a different edition of the work.
+[Edition candidates](books/edition_candidates.csv) lists the folios for this copy cited in *Vinciolo—36 Years*. Folio and cell-level matching remain to be reviewed. The [1588 dataset](https://github.com/sjonabok/data-vinciolo1588) covers a different edition of the work.
 
 Public-domain designs. Source scans are linked. Scan terms: https://creativecommons.org/licenses/by-nc-sa/4.0/ [Holding institution record](https://gallica.bnf.fr/ark:/12148/btv1b86220548).
 
